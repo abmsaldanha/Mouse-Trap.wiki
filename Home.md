@@ -6,24 +6,7 @@ por tirar as fotografias, funcionarão como um servidor para estabelecer a comun
 
 ### Timeline prevista
 ***
-* **Planeamento inicial**
-   * Estudos preliminares: 1 Mar - 15 Mar
-   * Estudo Tecnológico sobre ferramentas a utilizar: 1 Mar - 15 Mar
-   * Aquisição de Hardware: 15 Mar - 22 Mar
-   * Entrega do relatório de planeamento inicial: 15 Mar - 22 Mar
-* **Arduino**
-   * Integração do Arduino com as caixas: 22 Mar - 29 Mar
-   * Integração do sensor de movimento: 29 Mar - 5 Abr
-   * Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira: 29 Mar - 12 Abr
-* **Raspberry Pi**
-   * Comunicação com o Arduino: 12 Abr - 26 Abr
-   * Integração da câmara com o Raspberry Pi: 19 Abr - 3 Mai
-   * Testagem dos Componentes: 3 Mai - 10 Mai
-* **Android**
-   * Comunicação com o Raspberry Pi: 3 Mai - 17 Mai
-   * Interface gráfica da aplicação: 10 Mai - 24 Mai
-   * Desenvolvimento das funções técnicas para o projeto: 24 Mai - 30 Mai
-* **Documentação: 15 Mar - 30 Mai**
+![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/Captura%20de%20ecr%C3%A3%202021-05-25%20120352.png)
 
 ### Estado do Desenvolvimento
 
