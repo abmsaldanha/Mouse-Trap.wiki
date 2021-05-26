@@ -33,13 +33,15 @@ Tivemos alguns problemas no desenvolvimento do projeto, devido contratempos exte
 ## Componentes e interações no sistema
 ### Arduíno
 O Arduíno é o responsável pela deteção do rato através do sensor de movimento ao qual está ligado fisicamente, e por fechar a porta da armadilha através de um motor, caso algo seja detetado pelo sensor.
-A comunicação entre o Arduíno e o Raspberry Pi é feita a partir de um cabo USB. Quando algo é detetado pelo sensor de movimento o Arduíno envia informações para o Raspberry Pi de maneira que este realize as suas tarefas.
+A comunicação entre o Arduíno e o Raspberry Pi é feita a partir de um cabo USB. Quando algo é detetado pelo sensor de movimento o Arduíno envia informações para o Raspberry Pi e recebe uma resposta que influencia as tarefas de ambos.
 
 ### Raspberry Pi
 O Raspberry Pi tem ligada a si uma câmara, e é o responsável por tirar as fotografias. Funciona como um servidor para estabelecer a comunicação entre o Arduíno e o utilizador do smartphone Android. Esta comunicação é feita através de comunicações HTTP. Para este processo, vamos utilizar o Firebase para armazenar a informação de todas as ratoeiras, tal como as fotografias tiradas pelo Raspberry Pi no momento da deteção por parte do sensor, e o estado das ratoeiras (aberta/fechada). Também estabelece comunicação com o Arduíno através de um cabo USB, de maneira a enviar-lhe instruções como, fechar a porta da armadilha.
 
 ### Android
 O smartphone Android comunica com o Raspberry Pi, através de comunicações HTTP, mais concretamente, através do Firebase. O Android possui uma aplicação onde vai receber um alarme juntamente com uma fotografia capturada pelo Raspberry Pi. Nesta aplicação o utilizador tem a capacidade de controlar mais do que uma ratoeira, conseguindo distinguir de qual armadilha foi tirada a fotografia e enviada. O utilizador tem também a possibilidade de verificar o estado da armadilha, uma vez que esta informação esta armazenada na Firebase Realtime Database, enviar instruções de fecho de porta caso seja o pretendido para o Raspberry Pi, que de seguida envia para o Arduíno e vai ativar o motor servo ligado ao mesmo.
+
+
 
 
 
