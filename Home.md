@@ -1,15 +1,11 @@
 # Mouse Trap
-###  Descrição e objetivos do projeto
-***
+##  Descrição e objetivos do projeto
 O nosso projeto denominado Mouse Trap, tem como objetivo a construção de uma ratoeira automatizada, que permitirá realizar a captura de um rato, fotografar a mesma e posteriormente enviar a fotografia com o alarme para o smartphone Android do proprietário da armadilha. O utilizador também poderá controlar se a ratoeira permanece aberta ou é fechada, através do seu smartphone. Para as ratoeiras vamos utilizar caixas transparentes, o que vai facilitar tirar fotografias de fora das caixas. Cada uma vai estar ligada a um Arduino, responsável por interagir com o motor servo que controla a porta, e com o sensor de movimentos para detetar o rato. Os Raspberry Pi, responsáveis por tirar as fotografias, funcionarão como um servidor para estabelecer a comunicação entre o Arduino e o utilizador/smartphone. Posto isto, o smartphone será o dispositivo onde o utilizador irá receber as fotografias e controlar a abertura e o fecho das armadilhas através de comunicações HTTP com os Raspberry Pi. Para este processo, vamos utilizar a Firebase para armazenar a informação de todas as ratoeiras e como auxílio no desenvolvimento da aplicação Android.
 
-### Timeline prevista
-***
+## Timeline prevista
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/Captura%20de%20ecr%C3%A3%202021-05-25%20120352.png)
 
-### Estado do Desenvolvimento
-***
-
+## Estado do Desenvolvimento
 | **Tarefa**  | **Início** | **Fim**  | **Responsável** | **Estado** |
 | :--- | ------------- | ------------- | ------------- | ------------- |
 | **Planeameto Inicial**  | 01/03/21  | 22/03/21  | Todos os membros  | 100% | 
@@ -30,5 +26,21 @@ O nosso projeto denominado Mouse Trap, tem como objetivo a construção de uma r
 | Interface gráfica da aplicação  | 10/05/21  | 30/05/21  | Pedro Antunes  | 100% | 
 | Desenvolvimento das funções técnicas para o projeto  | Content Cell  | Content Cell  | Pedro Antunes  | Second Header |
 | **Documentação** | 15/03/21 | 30/05/21 | Ana Saldanha | 100% |
+
+## Causas de atrasos/avanços no desenvolvimento do projeto
+Tivemos alguns problemas no desenvolvimento do projeto, devido contratempos externos ao grupo, como o período de exames que interrompeu as aulas durante parte do mês de abril e ao atraso e indisponibilidade de certos materiais necessários a uma primeira fase do projeto como as ratoeiras, os sensores de movimento, o planeamento inicial sofreu alterações de forma a realizarmos as tarefas que eram possíveis para que o projeto fosse evoluindo.
+
+## Componentes e interações no sistema
+### Arduíno
+O Arduíno é o responsável pela deteção do rato através do sensor de movimento ao qual está ligado fisicamente, e por fechar a porta da armadilha através de um motor, caso algo seja detetado pelo sensor.
+A comunicação entre o Arduíno e o Raspberry Pi é feita a partir de um cabo USB. Quando algo é detetado pelo sensor de movimento o Arduíno envia informações para o Raspberry Pi de maneira que este realize as suas tarefas.
+
+### Raspberry Pi
+O Raspberry Pi é o responsável por tirar as fotografias e funciona como um servidor para estabelecer a comunicação entre o Arduíno e o utilizador do smartphone Android. Esta comunicação é feita através de comunicações HTTP. Para este processo, vamos utilizar o Firebase para armazenar a informação de todas as ratoeiras, tal como as fotografias tiradas pelo Raspberry Pi no momento da deteção por parte do sensor, e o estado das ratoeiras (aberta/fechada). Também estabelece comunicação com o Arduíno através de um cabo USB, de maneira a enviar-lhe instruções como, fechar a porta da armadilha.
+
+### Android
+O smartphone Android comunica com o Raspberry Pi como já foi mencionado na secção do Raspberry Pi, através de comunicações HTTP, mais explicitamente, através da Firebase. O Android possui uma aplicação onde vai receber um alarme juntamente com uma fotografia capturada pelo Raspberry Pi. Nesta aplicação o utilizador controla mais do que uma ratoeira, onde consegue distinguir de qual armadilha foi tirada a fotografia e posteriormente enviada. O utilizador tem também a possibilidade de verificar o estado da armadilha, uma vez que esta informação esta armazenada na Firebase Real Time Database, enviar instruções de fecho de porta caso seja o pretendido para o Raspberry Pi que de seguida envia para o Arduíno e vai ativar o motor servo ligado ao mesmo.
+
+
 
 
