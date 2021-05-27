@@ -1,24 +1,56 @@
-| **Tarefa**  | **Início** | **Fim**  | **Responsável** | **Estado** |
+| **Fases do projeto**  | **Início** | **Fim**  | **Responsável** | **Estado** |
 | :--- | ------------- | ------------- | ------------- | ------------- |
-| **Planeameto Inicial**  | 01/03/21  | 22/03/21  | Todos os membros  | 100% | 
+| **Planeameto Inicial**  | 01/03/21  | 15/05/21  | Todos os membros  | 100% | 
 | Estudos preliminares  | 01/03/21  | 15/03/21  | Todos os membros | 100% |
 | Estudo tecnológico sobre ferramentas a utilizar | 01/03/21 | 22/03/21 | Todos os membros| 100% |
-| Aquisição de hardware  | 15/03/21 | 15/05/2021  | Todos os membros  | 100% | 
+| Aquisição de hardware  | 15/03/21 | 15/05/21  | Todos os membros  | 100% | 
 | Entrega do relatório do planeamento inicial  | 15/03/21  | 22/03/21  | Todos os membros  | 100% |
-| **Arduíno** | ------------- | ------------- | ------------- | ------------- |
-| Integração do Arduino com as caixas | Content Cell  | Content Cell  | Pedro Cardoso  | Second Header | 
-| Integração do sensor de    movimento  | Content Cell  | Content Cell  | Pedro Cardoso  | Second Header |
-| Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | ------------- | ------------- | Pedro Cardoso | ------------- |
-| **Raspberry Pi**  | Content Cell  | Content Cell  | Daniel Rangel  | Second Header | 
-| Comunicação com o Arduíno  | Content Cell  | Content Cell  | Daniel Rangel  | Second Header |
-| Integração da câmara com o Raspberry Pi | ------------- | ------------- | Daniel Rangel | ------------- |
+| **Arduino** | 22/03/21 | 17/05/21 | Pedro Cardoso | 100% |
+| Integração do Arduino com as caixas | 22/03/21  | 29/03/21  | Pedro Cardoso  | 100% | 
+| Integração do sensor de movimento  | 15/05/21  | 17/05/21  | Pedro Cardoso  | 100% |
+| Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/03/21 | 18/05/21 | Pedro Cardoso | ------------ |
+| **Raspberry Pi**  | 03/05/21  | Content Cell  | Daniel Rangel  | Second Header | 
+| Comunicação com o Arduino  | 03/05/21 | 07/05/21  | Daniel Rangel e Pedro Cardoso  | 100% |
+| Integração da câmara com o Raspberry Pi | 03/05/21| 07/05/21 | Daniel Rangel | 100% |
 | Testagem dos componentes  | Content Cell  | Content Cell  | Daniel Rangel  | Second Header | 
 | **Android**  | Content Cell  | Content Cell  | Content Cell  | Second Header |
-| Comunicação com o Raspberry Pi | ------------- | ------------- | Pedro Antunes | ------------- |
-| Interface gráfica da aplicação  | 10/05/21  | 30/05/21  | Pedro Antunes  | 100% | 
+| Comunicação com o Raspberry Pi | 03/05/21 | 17/05/21 | Pedro Antunes e Daniel Rangel | 100% |
+| Interface gráfica da aplicação  | 10/05/21  | 31/05/21  | Pedro Antunes  | 100% | 
 | Desenvolvimento das funções técnicas para o projeto  | Content Cell  | Content Cell  | Pedro Antunes  | Second Header |
-| **Documentação** | 15/03/21 | 30/05/21 | Ana Saldanha | 100% |
+| **Documentação** | 15/03/21 | 31/05/21 | Ana Saldanha | 100% |
 
 ## **Planeamento inicial**
 
-**Atrasos:**
+**Atrasos** 
+
+Nesta etapa do projeto podemos verificar pela tabela acima descrita e pela timeline prevista que não houve qualquer atraso no cumprimento das seguintes tarefas: estudos preliminares, estudo tecnológico sobre ferramentas a utilizar, entrega do relatório do planeamento inicial. Relativamente à tarefa de aquisição de hardware podemos afirmar que houve um atraso significativo devido a um problema no sistema de email da faculdade, que levou a que os membros responsáveis não recebessem o email enviado pelo grupo do requerimento de material, e posteriormente, devido à indisponibilidade de alguns dos materiais fundamentais à realização do projeto, nomeadamente os sensores de movimento.
+
+Posto isto, não há mais nenhum tipo de problema relacionado com esta fase do projeto.
+
+## **Arduino** 
+**Atrasos**
+ 
+Durante a fase de desenvolvimento do Arduino houve uns contratempos, devido à época de exames do 1º semestre que ocorreu entre dia 12/04/21 até dia 03/05/21 e também à falta dos sensores de movimento. 
+
+**Problemas encontrados**
+1. **Problema:** O sensor de movimento deteta o movimento de abertura/fecho da porta da armadilha quando essa ação é solicitada pelo utilizador do smartphone Android e origina um novo registo de movimento que será novamente enviado ao utilizador.
+**Solução:** ????????????????????????????????????????????????????????????????????????????????????????
+
+## **Raspberry Pi**
+
+**Atrasos** 
+
+
+## **Android**
+
+**Problemas encontrados**
+1. **Problema:** 
+
+
+
+
+ 
+
+
+
+
