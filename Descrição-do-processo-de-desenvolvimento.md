@@ -27,7 +27,7 @@ O nosso projeto denominado Mouse Trap, tem como objetivo a construção de uma r
 | Desenvolvimento das funções técnicas para o projeto  | Content Cell  | Content Cell  | Pedro Antunes  | Second Header |
 | **Documentação** | 15/03/21 | 30/05/21 | Ana Saldanha | 100% |
 
-## Causas de atrasos/avanços no desenvolvimento do projeto
+## Causas de atrasos no desenvolvimento do projeto
 Tivemos alguns problemas no desenvolvimento do projeto, devido contratempos externos ao grupo, como o período de exames que interrompeu as aulas durante parte do mês de abril e ao atraso e indisponibilidade de certos materiais necessários a uma primeira fase do projeto como as ratoeiras, os sensores de movimento, o planeamento inicial sofreu alterações de forma a realizarmos as tarefas que eram possíveis para que o projeto fosse evoluindo.
 
 
