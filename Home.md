@@ -5,7 +5,6 @@ O nosso projeto denominado Mouse Trap, tem como objetivo a construção de uma r
 ## Timeline prevista
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/diagrama%20de%20gantt.png)
 
-
 ## Estado do Desenvolvimento
 | **Tarefa**  | **Início** | **Fim**  | **Responsável** | **Estado** |
 | :--- | ------------- | ------------- | ------------- | ------------- |
