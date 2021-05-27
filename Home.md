@@ -47,7 +47,9 @@ Como suporte básico do nosso sistema temos o Arduíno que está ligado fisicame
 será com base nos pedidos e respostas HTTP. Através destas ligações tanto é possível que o sistema abra e feche a armadilha caso o sensor detete movimento na caixa,  como pelo utilizador caso este a pretenda fechar/abrir.
 
 ### Diagrama de colaboração de componentes de Software
+![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/diagrama%20de%20colaboracao%20de%20componentes%20de%20software.png)
 
+O Diagrama de Software, apresenta o fluxo do projeto desde a deteção de movimento, à comunicação com o utilizador e o controlo do estado da armadilha (aberta/fechada). Todos estes eventos estão interligados através de ligações físicas, exceto as ligações que lidam com o Firebase DB (ligação entre o Raspberry Pi e o Android) que serão através de Wi-Fi por pedidos HTTP.
 
 
 
