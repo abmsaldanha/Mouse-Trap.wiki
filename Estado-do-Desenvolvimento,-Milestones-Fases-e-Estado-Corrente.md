@@ -5,15 +5,15 @@
 | Estudo tecnológico sobre ferramentas a utilizar | 01/03/21 | 22/03/21 | Todos os membros| 100% |
 | Aquisição de hardware  | 15/03/21 | 15/05/21  | Todos os membros  | 100% | 
 | Entrega do relatório do planeamento inicial  | 15/03/21  | 22/03/21  | Todos os membros  | 100% |
-| **Arduino** | 22/03/21 | 18/05/21 | Pedro Cardoso | 100% |
-| Integração do Arduino com as caixas | 22/03/21  | 29/03/21  | Pedro Cardoso  | 100% | 
+| **Arduino** | 03/05/21 | 18/05/21 | Pedro Cardoso | 100% |
+| Integração do Arduino com as caixas | 03/05/21  | 04/05/21  | Pedro Cardoso  | 100% | 
 | Integração do sensor de movimento  | 15/05/21  | 17/05/21  | Pedro Cardoso  | 100% |
-| Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/03/21 | 18/05/21 | Pedro Cardoso | ------------ |
+| Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/05/21 | 18/05/21 | Pedro Cardoso | ------------ |
 | **Raspberry Pi**  | 03/05/21  | Content Cell  | Daniel Rangel  | Second Header | 
 | Comunicação com o Arduino  | 03/05/21 | 07/05/21  | Daniel Rangel e Pedro Cardoso  | 100% |
-| Integração da câmara com o Raspberry Pi | 03/05/21| 07/05/21 | Daniel Rangel | 100% |
+| Integração da câmara com o Raspberry Pi | 03/05/21| 05/05/21 | Daniel Rangel | 100% |
 | Testagem dos componentes  | Content Cell  | Content Cell  | Daniel Rangel  | Second Header | 
-| **Android**  | Content Cell  | Content Cell  | Content Cell  | Second Header |
+| **Android**  | 03/05/21  | Content Cell  | Pedro Antunes | Second Header |
 | Comunicação com o Raspberry Pi | 03/05/21 | 17/05/21 | Pedro Antunes e Daniel Rangel | 100% |
 | Interface gráfica da aplicação  | 10/05/21  | 31/05/21  | Pedro Antunes  | 100% | 
 | Desenvolvimento das funções técnicas para o projeto  | Content Cell  | Content Cell  | Pedro Antunes  | Second Header |
@@ -23,7 +23,7 @@
 
 **Atrasos** 
 
-Nesta etapa do projeto podemos verificar pela tabela acima descrita e pela timeline prevista que não houve qualquer atraso no cumprimento das seguintes tarefas: estudos preliminares, estudo tecnológico sobre ferramentas a utilizar, entrega do relatório do planeamento inicial. Relativamente à tarefa de aquisição de hardware podemos afirmar que houve um atraso significativo devido a um problema no sistema de email da faculdade, que levou a que os membros responsáveis não recebessem o email enviado pelo grupo do requerimento de material, e posteriormente, devido à indisponibilidade de alguns dos materiais fundamentais à realização do projeto, nomeadamente os sensores de movimento.
+Nesta etapa do projeto podemos verificar pela tabela acima descrita e pela timeline prevista que não houve qualquer atraso no cumprimento das seguintes tarefas: estudos preliminares, estudo tecnológico sobre ferramentas a utilizar, entrega do relatório do planeamento inicial. Relativamente à tarefa de aquisição de hardware podemos afirmar que houve um atraso significativo devido a um problema no sistema de email da faculdade, que levou a que os membros responsáveis não recebessem o email enviado pelo grupo sobre o requerimento de material, que acabou por nos ser atribuído no dia 22/04/21, e uma vez que nem todos os materiais estavam disponíveis nessa data, nomeadamente os sensores de movimento, foram-nos dados numa data posterior, 15/05/21.
 
 Posto isto, não há mais nenhum tipo de problema relacionado com esta fase do projeto.
 
