@@ -23,7 +23,7 @@
 
 **Atrasos** 
 
-Nesta etapa do projeto podemos verificar pela tabela acima descrita e pela timeline prevista que não houve qualquer atraso no cumprimento das seguintes tarefas: estudos preliminares, estudo tecnológico sobre ferramentas a utilizar, entrega do relatório do planeamento inicial. Relativamente à tarefa de aquisição de hardware podemos afirmar que houve um atraso significativo devido a um problema no sistema de email da faculdade, que levou a que os membros responsáveis não recebessem o email enviado pelo grupo sobre o requerimento de material, que acabou por nos ser atribuído no dia 22/04/21, e uma vez que nem todos os materiais estavam disponíveis nessa data, nomeadamente os sensores de movimento, foram-nos dados numa data posterior, 15/05/21.
+Nesta etapa do projeto podemos verificar pela tabela acima descrita e pela timeline prevista que não houve qualquer atraso no cumprimento das seguintes tarefas: estudos preliminares, estudo tecnológico sobre ferramentas a utilizar, entrega do relatório do planeamento inicial. Relativamente à tarefa de aquisição de hardware podemos afirmar que houve um atraso devido a um problema no sistema de email da faculdade, que levou a que os membros responsáveis não recebessem o email enviado pelo grupo sobre o requerimento de material, que acabou por nos ser atribuído no dia 22/04/21, e uma vez que nem todos os materiais estavam disponíveis nessa data, nomeadamente os sensores de movimento, foram-nos dados numa data posterior, 15/05/21.
 
 Posto isto, não há mais nenhum tipo de problema relacionado com esta fase do projeto.
 
