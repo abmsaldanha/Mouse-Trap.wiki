@@ -5,10 +5,10 @@
 | Estudo tecnológico sobre ferramentas a utilizar | 01/03/21 | 22/03/21 | Todos os membros| 100% |
 | Aquisição de hardware  | 15/03/21 | 15/05/21  | Todos os membros  | 100% | 
 | Entrega do relatório do planeamento inicial  | 15/03/21  | 22/03/21  | Todos os membros  | 100% |
-| **Arduino** | 03/05/21 | 18/05/21 | Pedro Cardoso | 100% |
+| **Arduino** | 03/05/21 | 17/05/21 | Pedro Cardoso | 100% |
 | Integração do Arduino com as caixas | 03/05/21  | 04/05/21  | Pedro Cardoso  | 100% | 
-| Integração do sensor de movimento  | 15/05/21  | 17/05/21  | Pedro Cardoso  | 100% |
-| Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/05/21 | 18/05/21 | Pedro Cardoso | ------------ |
+| Integração do sensor de movimento  | 15/05/21  | 16/05/21  | Pedro Cardoso  | 100% |
+| Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/05/21 | 17/05/21 | Pedro Cardoso | ------------ |
 | **Raspberry Pi**  | 03/05/21  | Content Cell  | Daniel Rangel  | Second Header | 
 | Comunicação com o Arduino  | 03/05/21 | 07/05/21  | Daniel Rangel e Pedro Cardoso  | 100% |
 | Integração da câmara com o Raspberry Pi | 03/05/21| 05/05/21 | Daniel Rangel | 100% |
