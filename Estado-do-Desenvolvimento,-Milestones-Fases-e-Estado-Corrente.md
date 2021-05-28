@@ -1,23 +1,23 @@
 | **Fases do projeto**  | **Início** | **Fim**  | **Responsável** | **Estado** |
 | :--- | ------------- | ------------- | ------------- | ------------- |
-| **Planeameto Inicial**  | 01/03/21  | 15/05/21  | Todos os membros  | 100% | 
+| **Planeameto Inicial**  | **01/03/21**  | **15/05/21**  | **Todos os membros**  | **100%** | 
 | Estudos preliminares  | 01/03/21  | 15/03/21  | Todos os membros | 100% |
 | Estudo tecnológico sobre ferramentas a utilizar | 01/03/21 | 22/03/21 | Todos os membros| 100% |
 | Aquisição de hardware  | 15/03/21 | 15/05/21  | Todos os membros  | 100% | 
 | Entrega do relatório do planeamento inicial  | 15/03/21  | 22/03/21  | Todos os membros  | 100% |
-| **Arduino** | 03/05/21 | 17/05/21 | Pedro Cardoso | 100% |
+| **Arduino** | **03/05/21** | **17/05/21** | **Pedro Cardoso** | **100%** |
 | Integração do Arduino com as caixas | 03/05/21  | 04/05/21  | Pedro Cardoso  | 100% | 
 | Integração do sensor de movimento  | 15/05/21  | 16/05/21  | Pedro Cardoso  | 100% |
 | Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/05/21 | 17/05/21 | Pedro Cardoso | ------------ |
-| **Raspberry Pi**  | 03/05/21  | 10/05/21  | Daniel Rangel  | 100% | 
-| Comunicação com o Arduino  | 03/05/21 | 07/05/21  | Daniel Rangel e Pedro Cardoso  | 100% |
+| **Raspberry Pi**  | **03/05/21**  | **10/05/21**  | **Daniel Rangel**  | **100%** | 
+| Comunicação com o Arduino  | 03/05/21 | 17/05/21  | Daniel Rangel e Pedro Cardoso  | 100% |
 | Integração da câmara com o Raspberry Pi | 03/05/21| 05/05/21 | Daniel Rangel | 100% |
 | Testagem dos componentes  | 07/05/21  | 10/05/21  | Daniel Rangel  | 100% | 
-| **Android**  | 03/05/21  | 31/05/21  | Pedro Antunes | 100% |
+| **Android**  | **03/05/21**  | **31/05/21**  | **Pedro Antunes** | **100%** |
 | Comunicação com o Raspberry Pi | 03/05/21 | 17/05/21 | Pedro Antunes e Daniel Rangel | 100% |
 | Interface gráfica da aplicação  | 10/05/21  | 31/05/21  | Pedro Antunes  | 100% | 
 | Desenvolvimento das funções técnicas para o projeto  | 24/05/21  | 31/05/21  | Pedro Antunes  | 100% |
-| **Documentação** | 15/03/21 | 31/05/21 | Ana Saldanha | 100% |
+| **Documentação** | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
 
 ## **Planeamento inicial**
 
