@@ -5,7 +5,7 @@
 | Estudo tecnológico sobre ferramentas a utilizar | 01/03/21 | 22/03/21 | Todos os membros| 100% |
 | Aquisição de hardware  | 15/03/21 | 15/05/21  | Todos os membros  | 100% | 
 | Entrega do relatório do planeamento inicial  | 15/03/21  | 22/03/21  | Todos os membros  | 100% |
-| **Arduino** | 22/03/21 | 17/05/21 | Pedro Cardoso | 100% |
+| **Arduino** | 22/03/21 | 18/05/21 | Pedro Cardoso | 100% |
 | Integração do Arduino com as caixas | 22/03/21  | 29/03/21  | Pedro Cardoso  | 100% | 
 | Integração do sensor de movimento  | 15/05/21  | 17/05/21  | Pedro Cardoso  | 100% |
 | Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/03/21 | 18/05/21 | Pedro Cardoso | ------------ |
