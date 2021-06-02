@@ -5,7 +5,7 @@
 | Estudo tecnológico sobre ferramentas a utilizar | 01/03/21 | 22/03/21 | Todos os membros| 100% |
 | Aquisição de hardware  | 15/03/21 | 15/05/21  | Todos os membros  | 100% | 
 | Entrega do relatório do planeamento inicial  | 15/03/21  | 22/03/21  | Todos os membros  | 100% |
-| **Arduino** | **03/05/21** | **17/05/21** | **Pedro Cardoso** | **99%** |
+| **Arduino** | **03/05/21** | **20/05/21** | **Pedro Cardoso** | **99%** |
 | Integração do Arduino com as caixas | 03/05/21  | 04/05/21  | Pedro Cardoso  | 100% | 
 | Integração do sensor de movimento  | 15/05/21  | 16/05/21  | Pedro Cardoso  | 100% |
 | Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/05/21 | 20/05/21 | Pedro Cardoso | 95% |
@@ -18,6 +18,8 @@
 | Interface gráfica da aplicação  | 10/05/21  | 31/05/21  | Pedro Antunes  | 100% | 
 | Desenvolvimento das funções técnicas para o projeto  | 24/05/21  | 31/05/21  | Pedro Antunes  | 100% |
 | **Documentação** | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
+| Criação do sistema de controlo de versões | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
+| Criação do Firebase | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
 
 ## **Planeamento inicial**
 
@@ -34,17 +36,20 @@ Durante a fase de desenvolvimento do Arduino houve uns contratempos, devido à �
 
 **Problemas encontrados**
 1. **Problema:** O sensor de movimento deteta o movimento de abertura/fecho da porta da armadilha quando essa ação é solicitada pelo utilizador do smartphone Android e origina um novo registo de movimento que será novamente enviado ao utilizador. Cria um ciclo infinito de ação/reação.
-**Solução:** ????????????????????????????????????????????????????????????????????????????????????????
-Problema: Temporizador de 10 segundos de fecho automático da ratoeira não pode ser executado através do método delay() do Arduino, pois iria travar a execução do restante código.
-Solução: A cada iteração da função loop() o seguinte código é executado: 
-`if(motionDetected){
+**Solução:** Ainda não foi encontrada uma solução.
+2.  **Problema:** Temporizador de 10 segundos de fecho automático da ratoeira não pode ser executado através do método delay() do Arduino, pois iria travar a execução do restante código.
+**Solução:** A cada iteração da função loop() o seguinte código é executado:
+```
+if(motionDetected){
     float currentTime = millis();
     float deltaTime = currentTime - oldTime;
     oldTime = currentTime;
     totalTime += deltaTime;
-  }`
+  }
+```
 
-Desta forma, através do uso de millis() que corresponde ao tempo que passou desde que o programa foi iniciado podemos fazer uma contagem de 10 segundos sem interromper a execução do programa. 
+
+Desta forma, através do uso de **millis()** que corresponde ao tempo que passou desde que o programa foi iniciado podemos fazer uma contagem de 10 segundos sem interromper a execução do programa. 
 
 
 
