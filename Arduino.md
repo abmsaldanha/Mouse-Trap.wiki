@@ -2,12 +2,12 @@ O componente Arduino é o responsável pela deteção do rato através do sensor
 
 A comunicação entre o Arduino e o Raspberry Pi é feita a partir de um cabo USB. Quando algo é detetado pelo sensor de movimento o Arduino envia informações para o Raspberry Pi e recebe uma resposta que influencia as tarefas de ambos, assim podemos dizer que a comunicação entre ambos é bidirecional.
 
-#Funções
+# Funções
 
-###closeDoor()
+### closeDoor()
 
-###openDoor()
+### openDoor()
 
-###isOpen()
+### isOpen()
 
 
