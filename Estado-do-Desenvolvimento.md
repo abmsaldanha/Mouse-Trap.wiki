@@ -19,16 +19,11 @@
 | Desenvolvimento das funções técnicas para o projeto  | 03/05/21  | 31/05/21  | Pedro Antunes  | 100% |
 | **Documentação** | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
 
-## Planeamento inicial
-### Atrasos
-Nesta etapa do projeto podemos verificar pela tabela acima descrita e pela timeline prevista que não houve qualquer atraso no cumprimento das seguintes tarefas: estudos preliminares, estudo tecnológico sobre ferramentas a utilizar, entrega do relatório do planeamento inicial. Relativamente à tarefa de aquisição de hardware podemos afirmar que houve um atraso devido a um problema no sistema de email da faculdade, que levou a que os membros responsáveis não recebessem o email enviado pelo grupo sobre o requerimento de material, que acabou por nos ser atribuído no dia 22/04/21, e uma vez que nem todos os materiais estavam disponíveis nessa data, nomeadamente os sensores de movimento, foram-nos dados numa data posterior, 15/05/21.
 
-Posto isto, não há mais nenhum tipo de problema relacionado com esta fase do projeto.
+### Atrasos
+Podemos verificar pela tabela acima descrita e pela timeline prevista que o nosso projeto sofreu alterações relativamente ao período de desenvolvimento das tarefas umas vez que tivemos a época de exames desde 12/04/21 até 30/04/21. Também houve um pequeno atraso relativo à entrega do material, devido a um problema com o email da faculdade e à indisponibilidade dos sensores de movimento que nos foram fornecidos mais tarde. 
 
 ## Arduino
-### Atrasos
- Durante a fase de desenvolvimento do Arduino houve uns contratempos, devido à época de exames do 1º semestre que ocorreu entre dia 12/04/21 até dia 03/05/21 e também à falta dos sensores de movimento.
-
 ### Problemas encontrados
 1. **Problema:** O sensor de movimento deteta o movimento de abertura/fecho da porta da armadilha quando essa ação é solicitada pelo utilizador do smartphone Android e origina um novo registo de movimento que será novamente enviado ao utilizador. Cria um ciclo infinito de ação/reação.
 **Solução:** Ainda não foi encontrada uma solução.
