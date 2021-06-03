@@ -29,7 +29,7 @@ Posto isto, não há mais nenhum tipo de problema relacionado com esta fase do p
 
 ## Arduino
 ### Atrasos
- Durante a fase de desenvolvimento do Arduino houve uns contratempos, devido à época de exames do 1º semestre que ocorreu entre dia 12/04/21 até dia 03/05/21 e também à falta dos sensores de movimento. Começamos o desenvolvimento deste componente a partir do dia 03/05/21.
+ Durante a fase de desenvolvimento do Arduino houve uns contratempos, devido à época de exames do 1º semestre que ocorreu entre dia 12/04/21 até dia 03/05/21 e também à falta dos sensores de movimento.
 
 ### Problemas encontrados
 1. **Problema:** O sensor de movimento deteta o movimento de abertura/fecho da porta da armadilha quando essa ação é solicitada pelo utilizador do smartphone Android e origina um novo registo de movimento que será novamente enviado ao utilizador. Cria um ciclo infinito de ação/reação.
