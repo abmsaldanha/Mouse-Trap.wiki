@@ -52,8 +52,9 @@ Desta forma, através do uso de **millis()** que corresponde ao tempo que passou
 
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/problema%201.1%20android.png)
 
-2. As imagens das ratoeiras físicas ficam armazenadas no serviço de Storage da Firebase. Contudo na passagem de transmissão do Storage para o smartphone do utilizador, o download estava a ser feito mas posto isto, o ficheiro não era acessível. **Solução:** Criar ficheiros temporários para fazer o download do serviço Storage. Depois pegar no ficheiro temporário e fazer o decode do ficheiro para bites/bytes. Com estes bytes, conseguimos assim mostrar a imagem na aplicação do utilizador.
+2. **Problema:** As imagens das ratoeiras físicas ficam armazenadas no serviço de Storage da Firebase. Contudo na passagem de transmissão do Storage para o smartphone do utilizador, o download estava a ser feito mas posto isto, o ficheiro não era acessível. **Solução:** Criar ficheiros temporários para fazer o download do serviço Storage. Depois pegar no ficheiro temporário e fazer o decode do ficheiro para bites/bytes. Com estes bytes, conseguimos assim mostrar a imagem na aplicação do utilizador.
 
+![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/problema%202%20android.png)
 
 
 
