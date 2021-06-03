@@ -5,7 +5,7 @@ O código relativo ao RPi está presente num ficheiro Python com o nome de <qual
 
 ## Funções
 
-**take_picture():** Esta função trata de tirar uma fotografia com a camara do RPi e armazena-la em memória para ser depois enviada para a firebase.
+**take_picture():** Esta função trata de tirar uma fotografia com a câmara do RPi e armazená-la em memória para ser depois enviada para a firebase.
 
 **stream_handler(message):** Este será o listener responsável por reagir às alterações feitas na firebase.
 
