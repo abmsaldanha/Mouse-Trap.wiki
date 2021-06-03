@@ -12,4 +12,4 @@ O código relativo ao RPi está presente num ficheiro Python com o nome de <qual
 
 **arduino_listener()** : Este listener estará às escuta de communicações feitas pelo arduino através da porta USB pelo qual estarão ligados.
 
-message_arduino() : Função responsável pelo envio de mensagens para o arduino, para que este saiba quando abrir ou fechar a armadilha.
+**message_arduino()** : Função responsável pelo envio de mensagens para o arduino, para que este saiba quando abrir ou fechar a armadilha.
