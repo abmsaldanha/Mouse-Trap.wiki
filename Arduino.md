@@ -4,15 +4,9 @@ A comunicação entre o Arduino e o Raspberry Pi é feita a partir de um cabo US
 
 ## Funções
 
-**closeDoor()** 
+**closeDoor():** Função responsável por fechar a porta através de um ciclo que fecha continuamente a cada iteração.
 
-Função responsável por fechar a porta através de um ciclo que fecha continuamente a cada iteração.
+**openDoor():** Função responsável por abrir a porta através de um ciclo que abre continuamente a cada iteração.
 
-**openDoor()**
-
-Função responsável por abrir a porta através de um ciclo que abre continuamente a cada iteração.
-
-**isOpen()**
-
-Função que retorna _true_ se a porta estiver aberta e _false_ caso contrário.
+**isOpen():** Função que retorna _true_ se a porta estiver aberta e _false_ caso contrário.
 
