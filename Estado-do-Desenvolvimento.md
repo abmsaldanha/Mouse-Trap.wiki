@@ -21,7 +21,7 @@
 | Criação do sistema de controlo de versões | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
 | Criação do Firebase | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
 
-## **Planeamento inicial**
+## Planeamento inicial
 
 **Atrasos** 
 
@@ -29,7 +29,7 @@ Nesta etapa do projeto podemos verificar pela tabela acima descrita e pela timel
 
 Posto isto, não há mais nenhum tipo de problema relacionado com esta fase do projeto.
 
-## **Arduino** 
+## Arduino
 **Atrasos**
  
 Durante a fase de desenvolvimento do Arduino houve uns contratempos, devido à época de exames do 1º semestre que ocorreu entre dia 12/04/21 até dia 03/05/21 e também à falta dos sensores de movimento. 
