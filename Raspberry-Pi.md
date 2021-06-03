@@ -2,7 +2,7 @@ O Raspberry Pi tem ligada a si uma câmara, e é o componente responsável por t
 
 ## Código desenvolvido no componente Raspberry Pi
 
-O código relativo ao RPi está presente num ficheiro Python com o nome de <qualquercena.py> no qual é usada a biblioteca Pyrebase (https://github.com/thisbejim/Pyrebase) para facilitar na comunicação com a firebase. Neste script são então criadas 2 threads para as quais uma vai estar à espera de alterações vindas da Firebase através da chamada à firebase.database().stream(stream_handler), e a outra thread estará à espera de comunicação vinda do Arduino.
+O código relativo ao RPi está presente num ficheiro Python com o nome de <qualquercena.py> no qual é usada a biblioteca Pyrebase (https://github.com/thisbejim/Pyrebase) para facilitar na comunicação com a firebase. Neste script são então criadas 2 threads para as quais uma vai estar à espera de alterações vindas da Firebase através da chamada à **firebase.database().stream(stream_handler)**, e a outra thread estará à espera de comunicação vinda do Arduino.
 
 ### Funções
 
