@@ -2,8 +2,8 @@ O componente Arduino é o responsável pela deteção do rato através do sensor
 
 ## Código desenvolvido no componente Arduino
 
-O código relativo ao controlo da armadilha através do motor servo e a deteção de movimento com os seus sensores é realizado no ficheiro "mousetrap_arduino.ino", no qual começa com a chamada do Setup() para a configuração inicial do motor, sensor e conexão USB ao _Raspberry Pi_.
-De seguida este entra no seu ciclo principal Loop(), onde vai correr a maior parte do programa.
+O código relativo ao controlo da armadilha através do motor servo e a deteção de movimento com os seus sensores é realizado no ficheiro "mousetrap_arduino.ino", no qual começa com a chamada do **Setup()** para a configuração inicial do motor, sensor e conexão USB ao Raspberry Pi.
+De seguida este entra no seu ciclo principal **Loop()**, onde vai correr a maior parte do programa.
 
 ### Funções
 
@@ -15,5 +15,5 @@ De seguida este entra no seu ciclo principal Loop(), onde vai correr a maior par
 
 **resetFlags():** Função que ira retornar diferentes _flags_ para o seu estado de origem.
 
-**gotResponse():** Função usada para confirmar se o utilizador enviou uma mensagem durante o período entre "detected" e o seu timeout.
+**gotResponse():** Função usada para confirmar se o utilizador enviou uma mensagem durante o período entre "detected" e o seu _timeout_.
 
