@@ -18,8 +18,8 @@
 | Interface gráfica da aplicação  | 03/05/21  | 31/05/21  | Pedro Antunes  | 100% | 
 | Desenvolvimento das funções técnicas para o projeto  | 03/05/21  | 31/05/21  | Pedro Antunes  | 100% |
 | **Documentação** | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
-| Criação do sistema de controlo de versões | 03/05/21 | 03/05/21 | Ana Saldanha | 100% |
-| Criação da Firebase | 03/05/21 | 03/05/21 | Ana Saldanha | 100% |
+| Criação do sistema de controlo de versões | 02/05/21 | 02/05/21 | Ana Saldanha | 100% |
+| Criação da Firebase | 02/05/21 | 02/05/21 | Ana Saldanha | 100% |
 
 ## Planeamento inicial
 ### Atrasos
