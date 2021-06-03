@@ -14,9 +14,9 @@
 | Integração da câmara com o Raspberry Pi | 03/05/21| 05/05/21 | Daniel Rangel | 100% |
 | Testagem dos componentes  | 06/05/21  | 24/05/21  | Daniel Rangel  | 100% | 
 | **Android**  | **03/05/21**  | **31/05/21**  | **Pedro Antunes** | **100%** |
-| Comunicação com o Raspberry Pi | 03/05/21 | 17/05/21 | Pedro Antunes e Daniel Rangel | 100% |
-| Interface gráfica da aplicação  | 10/05/21  | 31/05/21  | Pedro Antunes  | 100% | 
-| Desenvolvimento das funções técnicas para o projeto  | 24/05/21  | 31/05/21  | Pedro Antunes  | 100% |
+| Comunicação com o Raspberry Pi | 03/05/21 | 15/05/21 | Pedro Antunes e Daniel Rangel | 100% |
+| Interface gráfica da aplicação  | 03/05/21  | 31/05/21  | Pedro Antunes  | 100% | 
+| Desenvolvimento das funções técnicas para o projeto  | 03/05/21  | 31/05/21  | Pedro Antunes  | 100% |
 | **Documentação** | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
 | Criação do sistema de controlo de versões | 03/05/21 | 03/05/21 | Ana Saldanha | 100% |
 | Criação da Firebase | 03/05/21 | 03/05/21 | Ana Saldanha | 100% |
