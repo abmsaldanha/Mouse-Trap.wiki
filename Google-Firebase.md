@@ -6,5 +6,5 @@ O utilizador controla duas ratoeiras com os id's: **-Madg32Ss6ZrU3MQI34l** e **-
 Cada uma delas possui:
 * **date:** corresponde à ultima atualização realizada.
 * **name:** corresponde ao nome da ratoeira.
-* **status:** corresponde ao estado da ratoeira (aberto, fechado ou detetado).
+* **status:** corresponde ao estado da ratoeira (open/close/detected). Detected corresponde ao estado em que o sensor deteta movimento.
 * **statusImage:** corresponde ao nome da fotografia armazenada na storage da firebase.
