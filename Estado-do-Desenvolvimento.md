@@ -42,9 +42,14 @@ if(motionDetected){
     totalTime += deltaTime;
   }
 ```
-
-
 Desta forma, através do uso de **millis()** que corresponde ao tempo que passou desde que o programa foi iniciado podemos fazer uma contagem de 10 segundos sem interromper a execução do programa. 
+
+## Android
+### Problemas encontrados
+1. **Problema:** Comunicação com o Raspberry através da Base de Dados da Firebase. A conexão à Firebase ocorreu sem problemas. Contudo, a leitura dos dados de cada referência da ratoeira estava com problemas. **Solução:** Serialização dos dados para a classe TrapStatus provenientes da Firebase.
+
+
+
 
 
 
