@@ -1,3 +1,10 @@
 A comunicação feita entre o servidor hospedado no Raspberry Pi e o dispositivo Android é feita através de um protocolo baseado em pedidos e respostas HTTP, mais especificamente a Realtime Database Firebase.
 
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/firebase.png)
+
+O utilizador controla duas ratoeiras com os id's: **-Madg32Ss6ZrU3MQI34l** e **-MbDEvGfJY_Wjv8Ovyij**. 
+Cada uma delas possui:
+* **date:** corresponde à ultima atualização realizada.
+* **name:** corresponde ao nome da ratoeira.
+* **status:** corresponde ao estado da ratoeira (aberto, fechado ou detetado).
+* **statusImage:** corresponde ao nome da fotografia armazenada na storage da firebase.
