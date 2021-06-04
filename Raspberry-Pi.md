@@ -1,4 +1,4 @@
-O Raspberry Pi tem ligada a si uma câmara, e é o componente responsável por tirar as fotografias. Funciona como um servidor para estabelecer a comunicação entre o Arduino e o utilizador do smartphone Android. Esta comunicação é feita através de comunicações HTTP, dessa forma, vamos utilizar a Firebase. Também estabelece comunicação com o Arduino através de um cabo USB, de maneira a enviar-lhe e a receber instruções. 
+O Raspberry Pi tem ligada a si uma câmara, e é o componente responsável por tirar as fotografias. Funciona como um intermediário para estabelecer a comunicação entre o Arduino e o utilizador do smartphone Android. Esta comunicação é feita através de comunicações HTTP, dessa forma, vamos utilizar a Firebase. Também estabelece comunicação com o Arduino através de um cabo USB, de maneira a enviar-lhe e a receber instruções. 
 
 ## Código desenvolvido no componente Raspberry Pi
 
