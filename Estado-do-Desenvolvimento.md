@@ -52,6 +52,10 @@ Desta forma, através do uso de **millis()** que corresponde ao tempo que passou
 
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/problema%202%20android.png)
 
+## Raspberry Pi
+### Problemas encontrados
+1. **Problema:** Problema na testagem da comunicação entre o Arduino e o Raspberry Pi quando o RPi recebia um excesso de mensagens provenientes do Arduino num curto intervalo de tempo. **Solução:** Diminuir o envio de mensagens do Arduino para RPi e acrescentar um delay entre as mensagens. 
+
 
 
 
