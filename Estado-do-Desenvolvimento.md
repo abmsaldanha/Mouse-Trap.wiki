@@ -1,24 +1,25 @@
 | **Fases do projeto**  | **Início** | **Fim**  | **Responsável** | **Estado** |
 | :--- | ------------- | ------------- | ------------- | ------------- |
-| **Planeameto Inicial**  | **01/03/21**  | **15/05/21**  | **Todos os membros**  | **100%** | 
-| Estudos preliminares  | 01/03/21  | 15/03/21  | Todos os membros | 100% |
-| Estudo tecnológico sobre ferramentas a utilizar | 01/03/21 | 22/03/21 | Todos os membros| 100% |
-| Aquisição de hardware  | 15/03/21 | 15/05/21  | Todos os membros  | 100% | 
-| Entrega do relatório do planeamento inicial  | 15/03/21  | 22/03/21  | Todos os membros  | 100% |
-| **Arduino** | **03/05/21** | **20/05/21** | **Pedro Cardoso** | **99%** |
-| Integração do Arduino com as caixas | 03/05/21  | 04/05/21  | Pedro Cardoso  | 100% | 
-| Integração do sensor de movimento  | 15/05/21  | 16/05/21  | Pedro Cardoso  | 100% |
-| Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 15/05/21 | 20/05/21 | Pedro Cardoso | 95% |
-| **Raspberry Pi**  | **03/05/21**  | **24/05/21**  | **Daniel Rangel**  | **100%** | 
-| Comunicação com o Arduino  | 05/05/21 | 17/05/21  | Daniel Rangel e Pedro Cardoso  | 100% |
-| Integração da câmara com o Raspberry Pi | 03/05/21| 05/05/21 | Daniel Rangel | 100% |
-| Testagem dos componentes  | 06/05/21  | 24/05/21  | Daniel Rangel  | 100% | 
-| **Android**  | **03/05/21**  | **31/05/21**  | **Pedro Antunes** | **100%** |
-| Comunicação com o Raspberry Pi | 05/05/21 | 15/05/21 | Pedro Antunes e Daniel Rangel | 100% |
-| Interface gráfica da aplicação  | 03/05/21  | 31/05/21  | Pedro Antunes  | 100% | 
-| Desenvolvimento das funções técnicas para o projeto  | 03/05/21  | 31/05/21  | Pedro Antunes  | 100% |
-| **Documentação** | **15/03/21** | **31/05/21** | **Ana Saldanha** | **100%** |
-
+| **Planeameto Inicial**  | **01/03/21**  | **15/05/21**  | **Todos os membros**  | **Concluída** | 
+| Estudos preliminares  | 01/03/21  | 15/03/21  | Todos os membros | Concluída |
+| Estudo tecnológico sobre ferramentas a utilizar | 01/03/21 | 22/03/21 | Todos os membros| Concluída|
+| Aquisição de hardware  | 15/03/21 | 15/05/21  | Todos os membros  | Concluída | 
+| Entrega do relatório do planeamento inicial  | 15/03/21  | 22/03/21  | Todos os membros  | Concluída |
+| **Arduino** | **03/05/21** | **24/05/21** | **Pedro Cardoso** | **99%** |
+| Integração do Arduino com as caixas (já incluem o motor) | 03/05/21  | 04/05/21  | Pedro Cardoso  | Concluída | 
+| Integração do Arduino com o sensor de movimento  | 15/05/21  | 16/05/21  | Pedro Cardoso  | Concluída |
+| Preparação da colaboração entre o sensor de movimento e o mecanismo de fecho da ratoeira | 16/05/21 | 24/05/21 | Pedro Cardoso | 95% |
+| **Raspberry Pi**  | **03/05/21**  | **20/05/21**  | **Daniel Rangel**  | **Concluída** | 
+| Integração da câmara com o Raspberry Pi | 03/05/21 | 04/05/21 | Daniel Rangel e Pedro Cardoso  | Concluída |
+| Comunicação com o Arduino | 05/05/21 | 17/05/21  | Daniel Rangel | Concluída |
+| Testagem dos componentes  | 06/05/21  | 20/05/21  | Daniel Rangel  | Concluída | 
+| **Android**  | **03/05/21**  | **31/05/21**  | **Pedro Antunes** | **Concluída** |
+| Comunicação com o Raspberry Pi, através da Firebase | 04/05/21 | 15/05/21 | Pedro Antunes e Daniel Rangel | Concluída |
+| Interface gráfica da aplicação  | 03/05/21  | 31/05/21  | Pedro Antunes  | Concluída | 
+| Desenvolvimento das funções técnicas para o projeto  | 03/05/21  | 31/05/21  | Pedro Antunes  | Concluída |
+| **Documentação** | **15/03/21** | **31/05/21** | **Ana Saldanha** | **Concluída** |
+| Criação da Firebase | 30/04/21 | 30/04/21 | Ana Saldanha | Concluída |
+| Criação do Sistema de Controlo de Versões | 09/05/21 | 09/05/21 | Ana Saldanha | Concluída |
 
 ### Atrasos
 Podemos verificar pela tabela acima descrita e pela timeline prevista que o nosso projeto sofreu alterações relativamente ao período de desenvolvimento das tarefas umas vez que tivemos a época de exames desde 12/04/21 até 30/04/21. Também houve um pequeno atraso relativo à entrega do material, devido a um problema com o email da faculdade e à indisponibilidade dos sensores de movimento que nos foram fornecidos mais tarde. 
