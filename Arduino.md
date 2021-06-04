@@ -15,5 +15,5 @@ De seguida este entra no seu ciclo principal **Loop()**, onde vai correr a maior
 
 **resetFlags():** Função que ira retornar diferentes _flags_ para o seu estado de origem.
 
-**gotResponse():** Função usada para confirmar se o utilizador enviou uma mensagem durante o período entre "detected" e o seu _timeout_.
+**gotResponse():** Função usada para confirmar se o utilizador enviou uma mensagem durante o período entre _detected_ e o seu _timeout_.
 
