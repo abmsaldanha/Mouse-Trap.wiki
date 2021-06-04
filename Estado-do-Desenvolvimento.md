@@ -27,7 +27,7 @@ Podemos verificar pela tabela acima descrita e pela timeline prevista que o noss
 ## Arduino
 ### Problemas encontrados
 1. **Problema:** O sensor de movimento deteta o movimento de abertura/fecho da porta da armadilha quando essa ação é solicitada pelo utilizador do smartphone Android e origina um novo registo de movimento que será novamente enviado ao utilizador. Cria um ciclo infinito de ação/reação.
-**Solução:** Ainda não foi encontrada uma solução.
+**Solução:** Foi adicionado um delay de 2 segundos no inicio do programa antes de se ativar o sensor PIR para evitar que este detete o movimento da porta. Também foi adicionada uma flag para desativar o sensor quando a armadilha estiver fechada
 2.  **Problema:** Temporizador de 10 segundos de fecho automático da ratoeira não pode ser executado através do método delay() do Arduino, pois iria travar a execução do restante código.
 **Solução:** A cada iteração da função loop() o seguinte código é executado:
 ```
