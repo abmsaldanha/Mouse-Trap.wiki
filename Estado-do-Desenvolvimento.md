@@ -14,7 +14,7 @@
 | Comunicação com o Arduino | 05/05/21 | 17/05/21  | Daniel Rangel | Concluída |
 | Testagem dos componentes  | 06/05/21  | 20/05/21  | Daniel Rangel  | Concluída | 
 | **Android**  | **03/05/21**  | **31/05/21**  | **Pedro Antunes** | **Concluída** |
-| Comunicação com o Raspberry Pi, através da Firebase | 04/05/21 | 15/05/21 | Pedro Antunes e Daniel Rangel | Concluída |
+| Comunicação com o Raspberry Pi, através da Firebase | 04/05/21 | 15/05/21 | Pedro Antunes, Daniel Rangel e Ana Saldanha | Concluída |
 | Interface gráfica da aplicação  | 03/05/21  | 31/05/21  | Pedro Antunes  | Concluída | 
 | Desenvolvimento das funções técnicas para o projeto  | 03/05/21  | 31/05/21  | Pedro Antunes  | Concluída |
 | **Documentação** | **15/03/21** | **31/05/21** | **Ana Saldanha** | **Concluída** |
