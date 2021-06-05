@@ -48,9 +48,71 @@ Desta forma, através do uso de **millis()** que corresponde ao tempo que passou
 
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/problema%201.1%20android.png)
 
+```
+package com.mousetrapapplication;
+
+public class TrapStatus {
+    private int statusImage;
+    private String databaseReference;
+    private int cageImage;
+    private String name;
+    private String date;
+    private String status;
+
+    public TrapStatus() {}
+
+    public TrapStatus(int statusImage, String date, String status, String name){
+       this.statusImage = statusImage;
+       this.date = date;   
+       this.status = status;
+       this.name = name;
+    }
+
+    // SETTERS
+    public void setStatusImage(int statusImage) { this.statusImage = statusImage; }
+    public void setDate(String date) { this.date = date; }
+    public void setStatus(String status) { this.status = status; }
+    public void setName(String name) { this.name = name; }
+    public void setDatabaseReference(String reference) { this.databaseReferenfe = reference; }
+    public void setCageImage(int cageImage) { this.cageImage = cageImage; }
+
+    // GETTERS
+    public String getDate() { return date; }
+    public String getStatus() { return status; }
+    public int getStatusImage() { return statusImage; }
+    public String getName() { return name; }
+    public String getDatabaseReference() { return databaseReference; }
+    public int getCageImage() { return cageImage; }
+} 
+```
+
 2. **Problema:** As imagens das ratoeiras físicas ficam armazenadas no serviço de _Storage_ da _Firebase_. Contudo na passagem de transmissão do _Storage_ para o _smartphone_ do utilizador, o _download_ estava a ser feito mas posto isto, o ficheiro não era acessível. **Solução:** Criar ficheiros temporários para fazer o _download_ do serviço _Storage_. Depois pegar no ficheiro temporário e fazer o _decode_ do ficheiro para bites/bytes. Com estes bytes, conseguimos assim mostrar a imagem na aplicação do utilizador.
 
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/problema%202%20android.png)
+
+```
+else if (item.getKey().equals("statusImage")){
+     int statusImage = item.getValue(int.class);
+     String image_name = String.valueOf(statusImage);
+     storageReference = storageReference.child(image_name + ".jpeg");
+
+     try {
+         File localFile = File.createTempFile(image_name, suffix: ".jpeg");
+         storageReference.getFile(localFile).addOnSuccessListener(new OnSuccessListener<FileDownloadTask.TaskSnapshot>() {
+             @Override
+             public void onSuccess(FileDownloadTask.TaskSnapshot taskSnapshot) {
+                 //local temp file has been created
+                 Bitmap myBitmap = BitmapFactory.decodeFile(localFile.getAbsolutePath());
+                 status_image.setImageBitmap(myBitmap);
+              }
+          });
+     } catch (IOException e) {
+         e.printStackTrace();
+     }
+}
+
+
+```
 
 ## _Raspberry Pi_
 ### Problemas encontrados
