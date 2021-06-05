@@ -44,10 +44,6 @@ Desta forma, através do uso de **millis()** que corresponde ao tempo que passou
 ### Problemas encontrados
 1. **Problema:** Comunicação com o _Raspberry Pi_ através da Base de Dados da Firebase. A conexão à _Firebase_ ocorreu sem problemas. Contudo, a leitura dos dados de cada referência da ratoeira estava com problemas. **Solução:** Serialização dos dados para a classe TrapStatus provenientes da _Firebase_.
 
-![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/problema%201%20android.png)
-
-![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/problema%201.1%20android.png)
-
 ```
 package com.mousetrapapplication;
 
@@ -87,8 +83,6 @@ public class TrapStatus {
 ```
 
 2. **Problema:** As imagens das ratoeiras físicas ficam armazenadas no serviço de _Storage_ da _Firebase_. Contudo na passagem de transmissão do _Storage_ para o _smartphone_ do utilizador, o _download_ estava a ser feito mas posto isto, o ficheiro não era acessível. **Solução:** Criar ficheiros temporários para fazer o _download_ do serviço _Storage_. Depois pegar no ficheiro temporário e fazer o _decode_ do ficheiro para bites/bytes. Com estes bytes, conseguimos assim mostrar a imagem na aplicação do utilizador.
-
-![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/problema%202%20android.png)
 
 ```
 else if (item.getKey().equals("statusImage")){
