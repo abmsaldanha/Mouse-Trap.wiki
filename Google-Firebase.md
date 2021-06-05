@@ -1,6 +1,6 @@
 A comunicação feita entre o _Raspberry Pi_ e o dispositivo _Android_ é feita através de um protocolo baseado em pedidos e respostas HTTP, mais especificamente a _Realtime Database_ da _Firebase_. A imagem representada abaixo corresponde à _Realtime Database_ do nosso projeto.
 
-![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/firebase.png)
+![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/firebase%20com%20legenda.png)
 
 O utilizador controla duas ratoeiras com os _id's_: **-Madg32Ss6ZrU3MQI34l** e **-MbDEvGfJY_Wjv8Ovyij**. 
 Cada uma delas possui:
