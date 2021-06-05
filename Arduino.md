@@ -1,8 +1,8 @@
-O componente Arduino é o responsável pela deteção do rato através do sensor de movimento ao qual está ligado fisicamente, e por fechar a porta da armadilha através de um motor servo instalado na porta da ratoeira, caso algo seja detetado pelo sensor. A comunicação entre o Arduino e o Raspberry Pi é feita a partir de um cabo USB. Quando algo é detetado pelo sensor de movimento, o Arduino envia informações para o Raspberry Pi e recebe uma resposta que influencia as tarefas de ambos, assim podemos dizer que a comunicação entre ambos é bidirecional.
+O componente _Arduino_ é o responsável pela deteção do rato através do sensor de movimento ao qual está ligado fisicamente, e pela gestão do motor servo instalado na porta da armadilha. A comunicação entre o _Arduino_ e o _Raspberry Pi_ é feita a partir de um cabo USB. Quando algo é detetado pelo sensor de movimento, o _Arduino_ envia informações para o _Raspberry Pi_ e recebe uma resposta que influencia as tarefas de ambos, assim podemos dizer que a comunicação entre ambos é bidirecional.
 
-## Código desenvolvido no componente Arduino
+## Código desenvolvido no componente _Arduino_
 
-O código relativo ao controlo da armadilha através do motor servo e a deteção de movimento com os seus sensores é realizado no ficheiro "mousetrap_arduino.ino", no qual começa com a chamada do **Setup()** para a configuração inicial do motor, sensor e conexão USB ao Raspberry Pi.
+O código relativo ao controlo da armadilha através do motor servo e a deteção de movimento com os seus sensores é realizado no ficheiro "mousetrap_arduino.ino", no qual começa com a chamada do **Setup()** para a configuração inicial do motor, sensor e conexão USB ao _Raspberry Pi_.
 De seguida este entra no seu ciclo principal **Loop()**, onde vai correr a maior parte do programa.
 
 ### Funções
