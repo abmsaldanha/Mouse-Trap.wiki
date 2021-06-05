@@ -3,6 +3,8 @@ Na imagem representada imediatamente abaixo, podemos visualizar o resultado fina
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/armadilha%20final.png) 
 
 
-Apresentamos agora um vídeo do nosso projeto final em funcionamento.
+Apresentamos agora um vídeo do nosso projeto final em funcionamento: 
  
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/ezgif.com-gif-maker.gif)
+
+É possível observar a porta da ratoeira aberta, após detetar movimento temos uma espera de 5 segundos até ao fecho da porta. 
