@@ -2,3 +2,7 @@ Na imagem representada imediatamente abaixo, podemos visualizar o resultado fina
 
 ![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/armadilha%20final.png) 
 
+
+Apresentamos agora um vídeo do nosso projeto final em funcionamento.
+ 
+![](https://github.com/abmsaldanha/Mouse-Trap/blob/main/Images/ezgif.com-gif-maker.gif)
