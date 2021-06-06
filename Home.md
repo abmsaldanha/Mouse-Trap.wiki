@@ -1,1 +1,1 @@
-Welcome to the Mouse-Trap wiki!
+Mouse Trap
